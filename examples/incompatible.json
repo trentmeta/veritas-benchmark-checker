@@ -1,0 +1,25 @@
+{
+  "headline": {
+    "percent": "55.0",
+    "denominator": 100
+  },
+  "groups": [
+    {
+      "name": "Group A",
+      "percent": "60.0",
+      "denominator": 40
+    },
+    {
+      "name": "Group B",
+      "percent": "55.0",
+      "denominator": 60,
+      "successes": 33
+    }
+  ],
+  "assumptions": {
+    "exhaustive": true,
+    "non_overlapping": true,
+    "same_run_pool": true,
+    "attempt_weighted": true
+  }
+}
