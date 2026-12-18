@@ -48,3 +48,7 @@ For a displayed rate (p) with (d) decimals, convert it to the integer (q=10^d p)
 ## Demonstration
 
 The example files are synthetic. In the incompatible case, the headline and group breakdown cannot share an integer pass total. The same comparison is withheld when the aggregation assumptions are not confirmed.
+
+## Companion: rank uncertainty
+
+[Paired rank intervals](rank-intervals/README.md) adds a separate checker for paired binary scores. Its [ARC demo](rank-intervals/arc/README.md) reproduces a case where the point order looks clear but the archived sample cannot separate any pair at the simultaneous 95% level.

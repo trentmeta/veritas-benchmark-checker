@@ -1,0 +1,6 @@
+Models | unadjusted rank-1 coverage | focal Bonferroni coverage
+2 96.1485% 96.1485%
+5 88.5129% 96.8700%
+10 80.8575% 97.3828%
+25 68.9224% 97.7669%
+51 58.9651% 97.9834%

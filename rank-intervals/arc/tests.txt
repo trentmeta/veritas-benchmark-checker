@@ -1,0 +1,1 @@
+Exact null validity checked against every sample outcome in 830 small population and sample-size configurations. Census check passed.

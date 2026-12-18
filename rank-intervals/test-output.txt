@@ -1,0 +1,2 @@
+Exact conditional tail, Holm equality, cycle, tie, and missing-input tests pass.
+Exhaustive: 32,768 DAGs and 615,195 compatible orders; every rank endpoint and interior position matched.

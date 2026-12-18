@@ -1,0 +1,5 @@
+Qwen/Qwen1.5-7B-Chat full-correct 556 full-rank 4 sample-correct 137 interval [1, 4]
+google/gemma-1.1-7b-it full-correct 581 full-rank 3 sample-correct 139 interval [1, 4]
+meta-llama/Meta-Llama-3-8B-Instruct full-correct 612 full-rank 1 sample-correct 149 interval [1, 4]
+microsoft/phi-2 full-correct 587 full-rank 2 sample-correct 147 interval [1, 4]
+All held-back full-cohort ranks are covered on this one draw.

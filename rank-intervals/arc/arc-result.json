@@ -1,0 +1,179 @@
+{
+  "N": 1000,
+  "n": 240,
+  "alpha": "1/20",
+  "comparisons": 12,
+  "cycle": false,
+  "models": [
+    {
+      "name": "Qwen/Qwen1.5-7B-Chat",
+      "sample_correct": 137,
+      "sample_rank": 4,
+      "rank_interval": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "google/gemma-1.1-7b-it",
+      "sample_correct": 139,
+      "sample_rank": 3,
+      "rank_interval": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "sample_correct": 149,
+      "sample_rank": 1,
+      "rank_interval": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "microsoft/phi-2",
+      "sample_correct": 147,
+      "sample_rank": 2,
+      "rank_interval": [
+        1,
+        4
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "better": "Qwen/Qwen1.5-7B-Chat",
+      "than": "google/gemma-1.1-7b-it",
+      "wins_losses": [
+        26,
+        28
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    },
+    {
+      "better": "google/gemma-1.1-7b-it",
+      "than": "Qwen/Qwen1.5-7B-Chat",
+      "wins_losses": [
+        28,
+        26
+      ],
+      "p": "2615461123213760261526360472856145526809416405/5889670713122044988497123158821854359184482442",
+      "p_decimal": 0.44407595103518704,
+      "holm_reject": false
+    },
+    {
+      "better": "Qwen/Qwen1.5-7B-Chat",
+      "than": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "wins_losses": [
+        19,
+        31
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    },
+    {
+      "better": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "than": "Qwen/Qwen1.5-7B-Chat",
+      "wins_losses": [
+        31,
+        19
+      ],
+      "p": "1297299194318292334022703860495876836769915/24144913857535285282330628972015282383942282",
+      "p_decimal": 0.05372970895538828,
+      "holm_reject": false
+    },
+    {
+      "better": "Qwen/Qwen1.5-7B-Chat",
+      "than": "microsoft/phi-2",
+      "wins_losses": [
+        21,
+        31
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    },
+    {
+      "better": "microsoft/phi-2",
+      "than": "Qwen/Qwen1.5-7B-Chat",
+      "wins_losses": [
+        31,
+        21
+      ],
+      "p": "113240325098366709663988893540525631885876885/1151854419909477433174714123312023177257481806",
+      "p_decimal": 0.09831131707361604,
+      "holm_reject": false
+    },
+    {
+      "better": "google/gemma-1.1-7b-it",
+      "than": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "wins_losses": [
+        16,
+        26
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    },
+    {
+      "better": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "than": "google/gemma-1.1-7b-it",
+      "wins_losses": [
+        26,
+        16
+      ],
+      "p": "3418606571669464138616192272014853/44701601384134780362189734690254681",
+      "p_decimal": 0.07647615445120888,
+      "holm_reject": false
+    },
+    {
+      "better": "google/gemma-1.1-7b-it",
+      "than": "microsoft/phi-2",
+      "wins_losses": [
+        16,
+        24
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    },
+    {
+      "better": "microsoft/phi-2",
+      "than": "google/gemma-1.1-7b-it",
+      "wins_losses": [
+        24,
+        16
+      ],
+      "p": "322095087874695445116591922150567/2517204186590719649272793172166414",
+      "p_decimal": 0.1279574734503117,
+      "holm_reject": false
+    },
+    {
+      "better": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "than": "microsoft/phi-2",
+      "wins_losses": [
+        23,
+        21
+      ],
+      "p": "2286570777056867269911807923717564882847/5214620607864858668370881310556969557374",
+      "p_decimal": 0.4384922603205663,
+      "holm_reject": false
+    },
+    {
+      "better": "microsoft/phi-2",
+      "than": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "wins_losses": [
+        21,
+        23
+      ],
+      "p": "1",
+      "p_decimal": 1.0,
+      "holm_reject": false
+    }
+  ]
+}
